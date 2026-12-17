@@ -6,6 +6,9 @@
 
 <picture><source media="(max-width: 767px)" srcset="images/outils-mobile.svg"><img src="images/outils.svg" width="100%" alt="Les outils que j'utilise. Cyber : Parrot OS, Nmap, Burp Suite, Metasploit, Hashcat, Splunk. Réseau : Wireshark, Cisco, Cloudflare, nginx, WireGuard. Code et système : Linux, Python, JavaScript, Node.js, Git, Bash, Docker."></picture>
 
-<p>Mes outils seront publiés ici, chacun dans son dépôt : cyber, télécom, réseau.</p>
+<h3>Mes outils</h3>
+<ul>
+<li><a href="https://github.com/pdg-yns/numeros-fr"><b>numeros-fr</b></a> : comprendre un numéro de téléphone français (mobile, fixe, surtaxé, tranche d’appels automatisés, opérateur du bloc) d’après les fichiers de l’Arcep. Pour JavaScript, Python et le terminal. <a href="https://pdg-yns.github.io/numeros-fr/">Essayer</a>.</li>
+</ul>
 
 <p><sub>Mon portfolio : <a href="https://yanis-portfolio.com">yanis-portfolio.com</a>. La lune de la bannière est dessinée en points d'après sa phase réelle. Le code des images est dans <a href="outils">outils</a>.</sub></p>
