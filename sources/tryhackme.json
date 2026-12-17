@@ -1,0 +1,45 @@
+{
+  "releve": "2026-12-17",
+  "source": "https://tryhackme.com/p/pdg.yns (profil public, lu dans le navigateur)",
+  "pseudo": "pdg.yns",
+  "depuis": "mai 2026",
+  "ligue": "Diamond",
+  "classement": "Top 1 %",
+  "capacite": 69,
+  "serie": 92,
+  "evenements": 5597,
+  "parcours": "Jr Penetration Tester",
+  "outils": [
+    "Web",
+    "Splunk",
+    "Wireshark",
+    "Dirbuster",
+    "Nmap",
+    "Linux",
+    "Windows",
+    "Hashcat",
+    "Haiti"
+  ],
+  "badges": [
+    "3 Day Streak",
+    "7 Day Streak",
+    "30 Day Streak",
+    "cat linux.txt",
+    "First Four"
+  ],
+  "activite_annee": 2026,
+  "activite_note": "Grille de TryHackMe : un jour par case, colonne après colonne (11 jours par colonne), niveau 0 à 4.",
+  "activite": [
+    "0000000000003422110000004444411400",
+    "0000000000004221110000004444411400",
+    "000000000000223211000000441441140",
+    "000000000000424211000000141441120",
+    "000000000000444201000000141441440",
+    "000000000000422111000004444411440",
+    "000000000000402201000004444412440",
+    "000000000000242110000001444411440",
+    "000000000001441210000041441411440",
+    "000000000000422311000004442411440",
+    "000000000004442110000044441411400"
+  ]
+}

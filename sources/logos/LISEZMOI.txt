@@ -1,0 +1,3 @@
+Logos des outils : Simple Icons 16.41.0 (https://simpleicons.org), licence CC0 1.0.
+Seul le tracé (attribut d de la balise path) est repris dans les images du profil.
+Les logos restent les marques de leurs propriétaires ; ils indiquent seulement les outils utilisés.
