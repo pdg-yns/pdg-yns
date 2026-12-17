@@ -4,8 +4,13 @@ import { writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { LIENS } from './liens.mjs';
+
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://yanis-portfolio.com';
+
+// Boutons de liens : hauteur fixe, largeur libre, donc quatre par ligne sur ordinateur et deux sur téléphone.
+const liens = LIENS.map((l) => `<a href="${l.url}"><img src="images/liens/${l.nom}.svg" height="44" alt="${l.libelle}"></a>`).join(' ');
 
 const banniere = '<a href="' + SITE + '"><picture>'
   + '<source media="(max-width: 767px)" srcset="images/ciel-mobile.svg">'
@@ -27,6 +32,8 @@ const outils = '<picture><source media="(max-width: 767px)" srcset="images/outil
 
 // Pas de ligne vide à l'intérieur d'un bloc HTML : GitHub y reprendrait le Markdown.
 const texte = `${banniere}
+
+<p align="center">${liens}</p>
 
 ${cyber}
 
