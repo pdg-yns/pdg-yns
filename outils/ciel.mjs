@@ -41,9 +41,9 @@ const FORMATS = {
     tailles: { nom: 66, texte: 25, repere: 14 },
     textes: [
       ['nom', 72, 150, 'Yanis Pedregal', ''],
-      ['texte', 74, 204, 'Conseiller en boutique télécom.', 'a2'],
-      ['texte', 74, 240, 'Je fais des outils utiles, en télécom', 'a2'],
-      ['texte', 74, 276, 'et en cybersécurité, et je les partage ici.', 'a2'],
+      ['texte', 74, 204, 'Télécom, réseau et cybersécurité.', 'a2'],
+      ['texte', 74, 240, 'Je fais des outils utiles', 'a2'],
+      ['texte', 74, 276, 'et je les partage ici.', 'a2'],
       ['repere', 74, 362, `${ligneDate} : ${lignePhase}`, 'a3'],
     ],
   },
@@ -52,11 +52,10 @@ const FORMATS = {
     calme: { x0: 0, x1: 600, y0: 420, y1: 750 },
     tailles: { nom: 56, texte: 28, repere: 17 },
     textes: [
-      ['nom', 46, 482, 'Yanis Pedregal', ''],
-      ['texte', 48, 536, 'Conseiller en boutique télécom.', 'a2'],
-      ['texte', 48, 576, 'Je fais des outils utiles,', 'a2'],
-      ['texte', 48, 616, 'en télécom et en cybersécurité,', 'a2'],
-      ['texte', 48, 656, 'et je les partage ici.', 'a2'],
+      ['nom', 46, 496, 'Yanis Pedregal', ''],
+      ['texte', 48, 550, 'Télécom, réseau et cybersécurité.', 'a2'],
+      ['texte', 48, 590, 'Je fais des outils utiles', 'a2'],
+      ['texte', 48, 630, 'et je les partage ici.', 'a2'],
       ['repere', 48, 714, ligneDate, 'a3'],
       ['repere', 48, 742, lignePhase, 'a3'],
     ],
@@ -93,7 +92,7 @@ const fabriquer = (nom, f) => {
   const course = 2 * lune.R + 40;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L} ${H}" width="${L}" height="${H}" role="img" aria-labelledby="titre desc">
   <title id="titre">Yanis Pedregal</title>
-  <desc id="desc">Conseiller en boutique télécom. Je fais des outils utiles, en télécom et en cybersécurité, et je les partage ici. Dessin : la lune en points, telle qu'elle est le ${echapper(dateTexte)} (${echapper(lignePhase)}).</desc>
+  <desc id="desc">Télécom, réseau et cybersécurité. Je fais des outils utiles et je les partage ici. Dessin : la lune en points, telle qu'elle est le ${echapper(dateTexte)} (${echapper(lignePhase)}).</desc>
   <style>
     @font-face { font-family: 'Hanken'; font-weight: 400; src: url(data:font/woff2;base64,${POLICES['hanken-400']}) format('woff2'); }
     @font-face { font-family: 'Hanken'; font-weight: 600; src: url(data:font/woff2;base64,${POLICES['hanken-600']}) format('woff2'); }

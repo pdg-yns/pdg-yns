@@ -14,8 +14,8 @@ const liens = LIENS.map((l) => `<a href="${l.url}"><img src="images/liens/${l.no
 
 const banniere = '<a href="' + SITE + '"><picture>'
   + '<source media="(max-width: 767px)" srcset="images/ciel-mobile.svg">'
-  + '<img src="images/ciel.svg" width="100%" alt="Yanis Pedregal. Conseiller en boutique télécom. '
-  + 'Je fais des outils utiles, en télécom et en cybersécurité, et je les partage ici. '
+  + '<img src="images/ciel.svg" width="100%" alt="Yanis Pedregal. Télécom, réseau et cybersécurité. '
+  + 'Je fais des outils utiles et je les partage ici. '
   + 'Dessin : la lune de ce soir, en points."></picture></a>';
 
 // Une image par panneau, avec sa version téléphone (GitHub passe sur une seule colonne sous 768 px).
