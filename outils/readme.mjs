@@ -22,7 +22,7 @@ const cyber = panneau('https://tryhackme.com/p/pdg.yns', 'cyber',
   'Cybersécurité : top 1 % du classement TryHackMe, ligue la plus haute Diamond, plus longue série de 92 jours, '
   + 'parcours Jr Penetration Tester en cours. Mon année 2026 dessinée jour par jour en points.');
 const outils = '<picture><source media="(max-width: 767px)" srcset="images/outils-mobile.svg">'
-  + '<img src="images/outils.svg" width="100%" alt="Les outils que j\'utilise. Cyber : Kali Linux, Nmap, Burp Suite, Metasploit, Hashcat, Splunk. '
+  + '<img src="images/outils.svg" width="100%" alt="Les outils que j\'utilise. Cyber : Parrot OS, Nmap, Burp Suite, Metasploit, Hashcat, Splunk. '
   + 'Réseau : Wireshark, Cisco, Cloudflare, nginx, WireGuard. Code et système : Linux, Python, JavaScript, Node.js, Git, Bash, Docker."></picture>';
 
 // Pas de ligne vide à l'intérieur d'un bloc HTML : GitHub y reprendrait le Markdown.

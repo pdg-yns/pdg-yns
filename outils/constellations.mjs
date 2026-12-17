@@ -11,7 +11,7 @@ const CONSTELLATIONS = [
   {
     nom: 'Cyber',
     etoiles: [
-      ['kalilinux', 'Kali Linux', 90, 140], ['nmap', 'Nmap', 215, 118], ['burpsuite', 'Burp Suite', 330, 170],
+      ['parrotsecurity', 'Parrot OS', 90, 140], ['nmap', 'Nmap', 215, 118], ['burpsuite', 'Burp Suite', 330, 170],
       ['metasploit', 'Metasploit', 290, 288], ['hashcat', 'Hashcat', 160, 268], ['splunk', 'Splunk', 75, 372],
     ],
     liens: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 0], [4, 5]],
